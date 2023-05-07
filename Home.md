@@ -1,6 +1,7 @@
 Welcome to the shop wiki!
 
-![IMG_1199](https://user-images.githubusercontent.com/73628088/236680400-b027d83f-9550-47af-adb9-239b9392449b.JPG)
+![캡처](https://user-images.githubusercontent.com/73628088/236680751-ddd5ca4b-4453-4174-91d0-41473a9f7d1e.PNG)
+
 
 
 # 쇼핑몰 프로젝트
