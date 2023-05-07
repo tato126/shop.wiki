@@ -1,4 +1,8 @@
 Welcome to the shop wiki!
+
+![IMG_1199](https://user-images.githubusercontent.com/73628088/236680400-b027d83f-9550-47af-adb9-239b9392449b.JPG)
+
+
 # 쇼핑몰 프로젝트
 * 이 프로젝트는 책 스프링 부트 쇼핑몰 프로젝트 with JPA를 보고 만들었습니다.
 
